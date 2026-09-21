@@ -1,3 +1,5 @@
+
+
 # nof1.ai-predictive-prompt
 
 [English](README.md) | [中文](README-CN.md)
@@ -50,6 +52,6 @@ and llm_response.
 
 2.  Retrieve [user_prompt](prompts/user_prompt.md) and [cot_trace](prompts/cot_trace.md)
 3.  Examine llm_response to confirm that the expected llm output is a JSON containing coins and their parameters
-4.  Since the API does not return system_prompt, infer the [user_prompt](prompts/user_prompt.md). I used ChatGPT, DeepSeek, and Qwen respectively, and found ChatGPT's inference to be the most comprehensive.
+4.  Since the API does not return system_prompt, infer the [system_prompt](prompts/predictive_system_prompt.md). I used ChatGPT, DeepSeek, and Qwen respectively, and found ChatGPT's inference to be the most comprehensive.
 5.  Test: Send the [system_prompt](prompts/system_prompt.md) and [user_prompt](prompts/user_prompt.md) to DeepSeek-R1 or other models to check whether the returned result matches the one from the API.
     ![result](imgs/vs.png)
